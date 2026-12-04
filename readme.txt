@@ -45,6 +45,13 @@ FOLDER LAYOUT
                      Chain E = endothiapepsin, chain I = H-189 inhibitor.
   outputs/           Starts empty. Every file runProject.py generates goes
                      here, and nowhere else.
+  3er5_clefts.blend  3er5 pdb file converted to .ply uploaded to blender along
+                     with the top 20 largest clefts the surfnet program 
+                     produced. The clefts are set to wireframe in the viewport 
+                     and the h189 inhibitor is manually shaded teal for 
+                     visibility. This file was used to produce screenshots for
+                     the final presentation.
+
 
 
 SETTING UP THE PYTHON ENVIRONMENT
