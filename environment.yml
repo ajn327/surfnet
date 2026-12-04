@@ -1,0 +1,13 @@
+# Conda environment for the SURFNET reproduction (tested with Python 3.12).
+#   conda env create -f environment.yml
+#   conda activate surfnet
+#   python RunProject.py
+# Package versions come from requirements.txt, so both setups are identical.
+name: surfnet
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements.txt

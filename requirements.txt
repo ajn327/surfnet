@@ -1,0 +1,6 @@
+# Exact versions this project was tested with (Python 3.12).
+# The SURFNET pipeline itself (code/*.py except plot_results.py) uses only the
+# Python standard library; these packages are needed by code/plot_results.py.
+#   python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
+numpy==2.5.5
+matplotlib==3.11.2
